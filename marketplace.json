@@ -1,0 +1,100 @@
+{
+  "name": "shownotes",
+  "displayName": "Shownotes - Podcast Transcription & Show Notes",
+  "version": "1.0.0",
+  "description": "Extract transcripts from podcasts and YouTube videos, then create shareable show notes and summaries. Searches Apple Podcasts, retrieves YouTube transcripts, and generates professional show notes with summaries, quotes, and key takeaways.",
+  "author": {
+    "name": "Cooper",
+    "email": "cooper@shownotes.io",
+    "url": "https://github.com/forcequit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/forcequit/shownotes-skill.git"
+  },
+  "keywords": [
+    "podcast",
+    "transcription",
+    "show-notes",
+    "youtube",
+    "apple-podcasts",
+    "content-creation",
+    "audio",
+    "video",
+    "shownotes.io"
+  ],
+  "categories": [
+    "content-creation",
+    "productivity",
+    "media"
+  ],
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/forcequit/shownotes-skill",
+  "documentation": "https://github.com/forcequit/shownotes-skill#readme",
+  "bugs": {
+    "url": "https://github.com/forcequit/shownotes-skill/issues"
+  },
+  "requirements": {
+    "network": {
+      "required": true,
+      "domains": [
+        "plugins.shownotes.io"
+      ],
+      "note": "This skill requires network access to plugins.shownotes.io for podcast search and transcription services"
+    },
+    "python": {
+      "required": true,
+      "version": ">=3.7",
+      "packages": [
+        "requests"
+      ]
+    }
+  },
+  "features": [
+    "Search Apple Podcasts for episodes",
+    "Search YouTube for podcast videos",
+    "Extract transcripts from YouTube videos",
+    "Request transcription of podcast audio files",
+    "Access existing transcripts from shownotes.io database",
+    "Generate comprehensive show notes with summaries and takeaways",
+    "Create interactive HTML show notes pages"
+  ],
+  "installation": {
+    "command": "/plugin install shownotes@shownotes-skill",
+    "type": "plugin",
+    "autoActivate": true
+  },
+  "usage": {
+    "examples": [
+      "Find the latest Lex Fridman podcast about AI",
+      "Search for Tim Ferriss episodes on productivity",
+      "Get the transcript for this YouTube video",
+      "Create show notes for this podcast episode"
+    ],
+    "triggers": [
+      "podcast",
+      "show notes",
+      "transcript",
+      "youtube video",
+      "apple podcasts"
+    ]
+  },
+  "compatibility": {
+    "claudeCode": true,
+    "claudeApi": true,
+    "claudeWeb": true,
+    "minClaudeVersion": "3.5"
+  },
+  "changelog": {
+    "1.0.0": {
+      "date": "2025-11-01",
+      "changes": [
+        "Initial release",
+        "Apple Podcasts search integration",
+        "YouTube video search and transcription",
+        "Show notes generation with multiple formats",
+        "Interactive HTML output support"
+      ]
+    }
+  }
+}
